@@ -1,0 +1,70 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[english]{babel}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,graphicx,xcolor}
+\definecolor{progressgreen}{rgb}{0.224,0.451,0.357}
+\usepackage[unicode,hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+\setcounter{secnumdepth}{0}
+\pagestyle{plain}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE CoolRoute Brno - Heat-Aware Pedestrian Navigation\par}
+\end{center}
+\begin{center}
+  \href{https://is.mendelu.cz/auth/lide/clovek.pl?id=100907;}
+  {Dominik Jakubec (\texttt{xjakubec})},
+  \href{https://is.mendelu.cz/auth/lide/clovek.pl?id=100910;}
+  {Jiří Kužel (\texttt{xkuzel})},
+  \href{https://is.mendelu.cz/auth/lide/clovek.pl?id=100912;}
+  {Vojtěch Střílka (\texttt{xstrilka})}
+\end{center}
+
+\section*{Report 2 -- December 4, 2026}
+\section{Comparing Walking Routes}
+We compared two walking routes from the Faculty of Law, MUNI to Náměstí Svobody
+in the \texttt{Comparison\_route} layer. CoolRoute goes through parks.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Route} & \textbf{Walking Time} & \textbf{In Shade} &
+\textbf{Drinking Fountains} & \textbf{Benches} \\
+\midrule
+\href{https://www.google.com/maps/dir/Faculty+of+Law+Masaryk+University,+70,+Veve%C5%99%C3%AD+158,+611+80+Brno-st%C5%99ed/n%C3%A1m.+Svobody,+602+00+Brno-st%C5%99ed/@49.2015715,16.5899583,3099m/data=!3m2!1e3!4b1!4m14!4m13!1m5!1m1!1s0x4712943fc4e70101:0x2e71fd990a0dce26!2m2!1d16.5923288!2d49.2081576!1m5!1m1!1s0x47129450c7825733:0x230e36d02844ecf!2m2!1d16.6081305!2d49.1947448!3e2?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D}{Google Maps} & 25 min & 25\% & 1 & 16 \\
+CoolRoute & 34 min & 75\% & 4 & 40 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Maps, Layers and Experience Builder App}
+In ArcGIS Online, we paired the 2D web map \texttt{CoolRoute Brno - základní mapa} with the 3D web scene \texttt{3D Brno - CoolRoute}. In the 2D map, routes from the \texttt{Comparison\_route} layer are styled by route type -- CoolRoute as a blue line and Google Maps as a red line -- alongside supporting layers for benches, cafes and restaurants, drinking fountains, cooler zones, watercourses, green surfaces, sidewalks, and public transport stops and routes.
+
+Our \href{https://experience.arcgis.com/}{ArcGIS Experience Builder} app uses a single \texttt{Map} widget that keeps the same map view when switching between 2D and 3D. On the left side, a \texttt{List} widget shows route cards from \texttt{Comparison\_route} layer with line symbols, walking time, shade percentage, fountain count, and bench count. Selecting a card zooms the map to that route and filters the 2D layer so only the selected route is shown. In the top-right corner, a \texttt{Widget Controller} holds the \texttt{Legend} and \texttt{3D Toolbox} widgets.
+
+\section*{Next Steps}
+\begin{center}
+  \textbf{Overall project progress: 75\%}\par
+  \textcolor{progressgreen}{\rule{0.6375\linewidth}{10pt}}%
+  \textcolor[gray]{0.9}{\rule{0.2125\linewidth}{10pt}}
+\end{center}
+\begin{itemize}
+  \item Check summer shadows at 15:00 using EUBUCCO building heights and enable route filtering in the 3D scene.
+  \item If required, compare walking and an air-conditioned transit on a second route.
+  \item Public access to the hosted layers, 2D map, 3D scene, and app.
+  \item Finalize the app colors, document the interface in Figma, and prepare the presentation.
+\end{itemize}
+
+\clearpage
+\AddToHookNext{shipout/foreground}{\special{pdf:pagesize width 297mm height 210mm}}
+\newgeometry{layoutwidth=297mm,layoutheight=210mm,margin=14mm}
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\linewidth,height=0.85\textheight,keepaspectratio]{fig/comparison-route.png}
+  \caption{\href{https://experience.arcgis.com/experience/baf5461d461644a0aa4e6928b0a72d79}{ArcGIS Experience Builder prototype} comparing the Google Maps and CoolRoute walking route with open layer legend.}
+\end{figure}
+\end{document}
