@@ -8,7 +8,7 @@ Datasets prop:
 - Brno heatwave data
 - Atlas heatdata
 
-Webapp - responseive, navigation
+Webapp - responsive, navigation
 
 1. map: trips around Brno
 2. map: comparision (3) with google maps (also 3)
@@ -16,4 +16,4 @@ Webapp - responseive, navigation
 
 The route might be different in morning, afternoon, night
 
-Building heights: https://eubucco.com/ - nice data for Cz
+Building heights: https://eubucco.com/ - nice data for Czechia

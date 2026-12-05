@@ -152,7 +152,7 @@ From the repository root:
 
 ```sh
 cd proj/{dir}
-latexmk -xelatex -interaction=nonstopmode -halt-on-error -file-line-error -outdir=build main.tex
+latexmk -xelatex main.tex
 ```
 
-The PDF is generated at `proj/{dir}/build/main.pdf`. Build outputs are ignored by Git and must be generated locally.
+The PDF is generated at `proj/{dir}/main.pdf`.
