@@ -21,10 +21,10 @@ U každé chyby nebo nápadu si prosím poznamenejte:
 **Zaměření:** *Trasy, filtry, pop-upy vrstev, schody/přechody/MHD a celková datová přesnost.*
 
 ## 1.1 První načtení a hlavička (`Header` + `About`)
-- [ ] Otevři odkaz v **anonymním okně** (Chrome / Safari / Firefox).
-- [ ] Zkontroluj, že **nevyskočí žádné přihlašovací okno ArcGIS Online** (ani u samotné stránky, ani u jedné z vrstev).
-- [ ] Vlevo nahoře zkontroluj **logo CoolRoute** a název **`CoolRoute Brno`** – není logo rozmazané, oříznuté nebo s bílým čtvercem kolem?
-- [ ] Vpravo nahoře klikni na tlačítko **`About`**:
+- [x] Otevři odkaz v **anonymním okně** (Chrome / Safari / Firefox).
+- [x] Zkontroluj, že **nevyskočí žádné přihlašovací okno ArcGIS Online** (ani u samotné stránky, ani u jedné z vrstev).
+- [x] Vlevo nahoře zkontroluj **logo CoolRoute** a název **`CoolRoute Brno`** – není logo rozmazané, oříznuté nebo s bílým čtvercem kolem?
+- [x] Vpravo nahoře klikni na tlačítko **`About`**:
   - Otevře se informační okno čistě a bez HTML chyb/značek?
   - Přečti si celý anglický text – najdeš nějaký překlep, divnou formulaci nebo chybějící mezeru?
   - Zkontroluj jména autorů a zdroje dat (`data.brno.cz`, `EUBUCCO v0.2`, `OpenStreetMap`).
