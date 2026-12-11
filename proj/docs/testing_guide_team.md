@@ -70,41 +70,41 @@ U každé chyby nebo nápadu si prosím poznamenejte:
 **Zaměření:** *Legenda, 2D vs. 3D + stíny, zoomování, pop-upy (lavičky, pítka, kavárny, teploty), vyhledávání a responzivita (mobil/tablet).*
 
 ## 2.1 Levý panel – Přepínání záložek a Legenda (`Routes | Legend`)
-- [ ] Klikni nahoře vlevo na záložku **`Legend`** a pak zpět na **`Routes`**:
+- [x] Klikni nahoře vlevo na záložku **`Legend`** a pak zpět na **`Routes`**:
   - Funguje přepínání plynule a bez problikávání nebo překrývání textů?
   - Je aktivní záložka jasně barevně odlišená?
-- [ ] V záložce **`Legend`** zkontroluj postupně **každou položku legendy** odshora dolů (v oddáleném i přiblíženém stavu mapy):
+- [x] V záložce **`Legend`** zkontroluj postupně **každou položku legendy** odshora dolů (v oddáleném i přiblíženém stavu mapy):
   - Jsou **všechny názvy vrstev i podpopisky v angličtině**? (Hlavně zkontroluj **`Temperature`** – jestli tam ještě někde nezůstalo české `teplota`, nebo u MHD `transit_routes` místo hezkého anglického názvu!)
   - Odpovídají barvy a ikonky v legendě tomu, co je skutečně vidět na mapě?
   - Nedubluje se nějaká vrstva v legendě dvakrát?
 - [ ] Zkontroluj i **ikonku Legendy v pravém horním rohu mapy** (pokud tam ještě je) – dává smysl ji tam mít podruhé, když už je vlevo záložka `Legend`, nebo by bylo lepší ji z mapy odstranit?
 
 ## 2.2 Zoomování a čitelnost vrstev (celé Brno → čtvrť → ulice)
-- [ ] **Oddal mapu úplně na celé Brno** (tlačítkem `-` nebo kolečkem myši):
+- [x] **Oddal mapu úplně na celé Brno** (tlačítkem `-` nebo kolečkem myši):
   - Jsou pořád vidět všechny 4 porovnávací trasy (`Comparison routes`), modrá Brněnská přehrada (`Brno reservoir`), vodní toky a zeleň?
   - Není mapa při oddálení přeplácaná ikonkami?
-- [ ] **Klikni na tlačítko `Home` (domeček vlevo nahoře v mapě):**
+- [x] **Klikni na tlačítko `Home` (domeček vlevo nahoře v mapě):**
   - Na jakou část Brna se mapa vycentruje? Dává ten výchozí pohled smysl (jsou hned vidět trasy)?
-- [ ] **Přibliž mapu na úroveň ulice** (např. Park Lužánky, Moravské náměstí, Náměstí Svobody):
+- [x] **Přibliž mapu na úroveň ulice** (např. Park Lužánky, Moravské náměstí, Náměstí Svobody):
   - Funguje hezky **clustering u laviček (`Benches`)** a **kaváren (`Cafes & Restaurants`)** – rozpadají se kolečka s čísly plynule na jednotlivé ikonky?
   - Jsou dobře čitelné modré zóny kolem pítek (**`Drinking fountains - cooler zone`**) a řek (**`Watercourses - cooler zone`**)?
 
 ## 2.3 Kontrola Pop-upů (klikání na objekty v mapě)
 Klikni v mapě alespoň na 2 prvky od každého typu a zkontroluj, jestli je vyskakovací okno **čisté, srozumitelné a anglicky**:
-- [ ] **Lavička (`Benches`):** zobrazuje smysluplné údaje (např. `backrest`, `material`), nebo tam straší technické sloupce (`OBJECTID`, prázdné řádky)?
-- [ ] **Kavárna / restaurace (`Cafes & Restaurants`):** zobrazuje název a otevírací dobu/typ? Nejsou tam desítky surových českých sloupců?
-- [ ] **Pítko (`Drinking fountains`):** co se zobrazí po kliknutí? Je to čitelné?
-- [ ] **Teplota vzduchu (`Temperature`):** zkontroluj pop-up – je tam **`Temperature (°C)`** a **`Measured at`**, nebo ještě české `teplota` / `cas`?
+- [x] **Lavička (`Benches`):** zobrazuje smysluplné údaje (např. `backrest`, `material`), nebo tam straší technické sloupce (`OBJECTID`, prázdné řádky)?
+- [x] **Kavárna / restaurace (`Cafes & Restaurants`):** zobrazuje název a otevírací dobu/typ? Nejsou tam desítky surových českých sloupců?
+- [x] **Pítko (`Drinking fountains`):** co se zobrazí po kliknutí? Je to čitelné?
+- [x] **Teplota vzduchu (`Temperature`):** zkontroluj pop-up – je tam **`Temperature (°C)`** a **`Measured at`**, nebo ještě české `teplota` / `cas`?
 - [ ] **Brno reservoir / Green surfaces / Watercourses:** když klikneš na přehradu nebo park, nevyskočí otravný prázdný pop-up? (Pokud ano, poznamenej, že by se tam měl pop-up vypnout.)
 
 ## 2.4 3D režim (`3D Brno - CoolRoute`), stíny (`Shadow`) a vyhledávání (`Search`)
-- [ ] Vlevo dole na mapě klikni na náhled **`3D Brno`** (přepnutí do 3D scény):
+- [x] Vlevo dole na mapě klikni na náhled **`3D Brno`** (přepnutí do 3D scény):
   - Načtou se plynule 3D budovy s výškami z EUBUCCO?
   - Funguje otáčení a naklánění scény (pravé tlačítko myši / kompas)?
-- [ ] V pravém horním rohu klikni na nástroj **`Shadow`** (stíny / Daylight):
+- [x] V pravém horním rohu klikni na nástroj **`Shadow`** (stíny / Daylight):
   - Zobrazují se reálné stíny budov?
   - Zkus posunout čas (např. **9:00 ráno → 15:00 odpoledne → 19:00 večer**) a datum na červen/červenec – mění se stíny plynule?
-- [ ] Přepni se zpátky do **2D mapy** – vrátí se všechno bez chyby?
+- [x] Přepni se zpátky do **2D mapy** – vrátí se všechno bez chyby?
 - [ ] Vyzkoušej nástroj **`Search`** (lupa vpravo nahoře, pokud je zapnutá): zkus vyhledat např. `Náměstí Svobody, Brno` nebo `Lužánky` – najde to správné místo a přiblíží mapu?
 
 ## 2.5 Responzivita (mobil / zúžené okno prohlížeče)
