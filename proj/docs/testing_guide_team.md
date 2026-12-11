@@ -31,7 +31,7 @@ U každé chyby nebo nápadu si prosím poznamenejte:
   - Zkus okno zavřít tlačítkem **`OK`** i křížkem **`X`**.
 
 ## 1.2 Levý panel – Seznam tras (`Routes`)
-- [ ] Projdi postupně **všech 8 karet tras** (4 scénáře × `Google Maps` a `CoolRoute`) odshora dolů:
+- [x] Projdi postupně **všech 8 karet tras** (4 scénáře × `Google Maps` a `CoolRoute`) odshora dolů:
   1. *Faculty of Law, Masaryk University – Freedom Square*
   2. *Mendel University – Česká*
   3. *Main Railway Station – Špilberk Castle*
@@ -40,20 +40,20 @@ U každé chyby nebo nápadu si prosím poznamenejte:
   - Jsou vidět **všechny řádky textu** bez uříznutí (`Route`, `Distance`, `Time`, `Percentage of shadow`, `Fountains`, `Benches`)?
   - Sedí barva proužku vlevo (růžová/červená = Google Maps, tyrkysová = CoolRoute)?
   - Jsou všechny texty **100% anglicky** a bez překlepů (např. *Percentage*, ne *Percantage*)?
-- [ ] **Klikni postupně na každou z 8 karet:**
+- [x] **Klikni postupně na každou z 8 karet:**
   - Přiblíží se mapa plynule přesně na vybranou trasu?
   - Zvýrazní se trasa na mapě tak, aby šla hned poznat?
   - Klikni na tu samou kartu podruhé (odznačení) – vrátí se zvýraznění normálně zpět?
 
 ## 1.3 Horní lišta filtrů (`Filter`)
-- [ ] Zkontroluj vizuálně lištu filtrů nad mapou – **neobjevuje se nikde zbytečný šedý posuvník**, nejsou okraje pilulek oříznuté?
-- [ ] Otestuj každý přepínač zvlášť:
+- [x] Zkontroluj vizuálně lištu filtrů nad mapou – **neobjevuje se nikde zbytečný šedý posuvník**, nejsou okraje pilulek oříznuté?
+- [x] Otestuj každý přepínač zvlášť:
   1. Zapni **`Only CoolRoute`** → vlevo musí zůstat přesně **4 karty** (jen CoolRoute) a na mapě zmizet všechny červené trasy Google Maps.
   2. Vypni `Only CoolRoute` a zapni **`Routes with public transport`** → musí zůstat jen **2 karty** (*VIDA! – WWI Memorial*).
   3. Vypni předchozí a zapni **`70%+ of shadows`** → musí zůstat jen trasy s 70 %+ stínu.
   4. Zapni **`Benches with backrest`** a přibliž mapu na ulici (např. Lužánky nebo Moravské náměstí) → ubude část laviček (zůstanou jen ty s opěradlem)?
-- [ ] **Otestuj kombinaci více filtrů najednou** (např. `Only CoolRoute` + `Routes with public transport` → měla by zůstat přesně 1 karta: CoolRoute na přehradu).
-- [ ] Klikni úplně vpravo na kulaté tlačítko **`Reset`** (šipka dokola) → vypnou se všechny filtry najednou a vrátí se všech 8 tras?
+- [x] **Otestuj kombinaci více filtrů najednou** (např. `Only CoolRoute` + `Routes with public transport` → měla by zůstat přesně 1 karta: CoolRoute na přehradu).
+- [x] Klikni úplně vpravo na kulaté tlačítko **`Reset`** (šipka dokola) → vypnou se všechny filtry najednou a vrátí se všech 8 tras?
 
 ## 1.4 Kontrola geometrie tras a datových detailů na mapě
 - [ ] Přibliž se postupně na **začátek a konec každé ze 4 tras** – začínají a končí *Google Maps* a *CoolRoute* na stejném místě?
