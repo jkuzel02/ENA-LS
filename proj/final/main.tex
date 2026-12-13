@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\usepackage[english]{babel}
+\usepackage[margin=25mm]{geometry}
+\usepackage{enumitem}
+\setlist{itemsep=0.35em,topsep=0.5em}
+\usepackage{xurl}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{0B57D0}
+\usepackage[unicode,hidelinks]{hyperref}
+\newcommand{\resourcelink}[1]{\href{#1}{\textcolor{linkblue}{link}}}
+\urlstyle{same}
+\providecommand{\tightlist}
+  {\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{0}
+\title{CoolRoute Brno - Heat-Aware Pedestrian Navigation}
+\author{}
+\date{}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{center}
+    {\LARGE \@title\par}
+  \end{center}
+}
+\makeatother
+\begin{document}
+\maketitle
+
+\begin{center}
+  \href{https://is.mendelu.cz/auth/lide/clovek.pl?id=100907;}
+  {Dominik Jakubec (\texttt{xjakubec})},
+  \href{https://is.mendelu.cz/auth/lide/clovek.pl?id=100910;}
+  {Jiří Kužel (\texttt{xkuzel})},
+  \href{https://is.mendelu.cz/auth/lide/clovek.pl?id=100912;}
+  {Vojtěch Střílka (\texttt{xstrilka})}
+\end{center}
+
+\section{Finalization of the Project}
+
+\section{Work Completed Since Report 2}
+
+\begin{itemize}
+  \item Expanded the comparison to eight routes in four scenarios, including a walk-and-transit trip to Brno Reservoir.
+  \item Checked routes against \href{https://mapy.com/}{Mapy.com} and the 3D scene, and compared estimated shade, fountains, and nearby benches.
+  \item Published and tested the ArcGIS app with route cards, filters, and a 3D Daylight view.
+  \item Finalized the desktop and mobile Figma designs and prepared the presentation.
+\end{itemize}
+
+\section{Resources}
+
+\textbf{Public resources}
+\begin{itemize}
+  \item ArcGIS Online map -- \resourcelink{https://arcg.is/1qzSLz4}
+  \item Experience Builder Application showing the ArcGIS Online map -- \resourcelink{https://experience.arcgis.com/experience/baf5461d461644a0aa4e6928b0a72d79}
+  \item Figma design -- \resourcelink{https://www.figma.com/design/aVhoAT3OPbPRWSjprJaFel/CoolRoute-Brno?node-id=0-1&t=BCgB8RbeK1sCJlV4-1}
+  \item GeoJSON datasets and preparation scripts in \texttt{proj/data/} -- \resourcelink{https://github.com/jkuzel02/ENA-LS/tree/main/proj/data}
+\end{itemize}
+
+\textbf{Other part of the submission.} The PowerPoint presentation is submitted separately as \texttt{CoolRoute-Brno-presentation.pdf}.
+
+\end{document}
